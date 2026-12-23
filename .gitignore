@@ -1,0 +1,12 @@
+# virtual machine images
+*.ova
+*.iso
+*.vdi
+*.vmdk
+
+# secrets
+client.keys
+*.key
+*.pem
+.env
+passwords*
