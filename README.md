@@ -2,7 +2,7 @@
 
 A small home SOC: a Wazuh SIEM watches two virtual machines. I attack them myself in a safe way, look for the traces in the logs and write a short analyst report for each case.
 
-**Status: in progress.** The lab network is ready, the machines are next.
+**Status: in progress.** The lab network and the Wazuh server are running, the victim machines are next.
 
 ## Why
 
@@ -32,6 +32,7 @@ All machines will share one VirtualBox NAT network, `10.10.10.0/24`.
 ## Setup notes
 
 - [01 - Lab network](setup/01-network.md)
+- [02 - Wazuh server](setup/02-wazuh.md)
 
 ## Safety
 
