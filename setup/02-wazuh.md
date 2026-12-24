@@ -22,6 +22,8 @@ VBoxManage modifyvm soc-wazuh --nic1 natnetwork --nat-network1 SOCLab --graphics
 - `--nic1 natnetwork` moves the machine from the default bridged mode into the lab network.
 - `vmsvga` and the UTC clock are the settings recommended in the Wazuh docs.
 
+- Later changed to 1 CPU, because the machine froze with 4. See error 11 in the [error log](errors.md).
+
 ## 3. Clean snapshot
 
 ```powershell
