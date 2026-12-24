@@ -29,6 +29,8 @@ All machines will share one VirtualBox NAT network, `10.10.10.0/24`.
 | 4 | Autostart persistence | T1547.001, T1053.005 | planned |
 | 5 | Security log cleared | T1070.001 | planned |
 
+Practice: [Case 00 - failed logins followed by a success](cases/case-00-warmup.md)
+
 ## Setup notes
 
 - [01 - Lab network](setup/01-network.md)
