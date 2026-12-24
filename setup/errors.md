@@ -13,7 +13,7 @@ What broke while building the lab, why, and what fixed it.
 | 7 | The first test attack got "Connection refused" | The victim was still booting | Check that the victim is up before attacking |
 | 8 | Kali was very slow | Its disk was on a hard disk together with the other machines, and it had only 2 CPUs and 3 GB | Moved it to the SSD, gave it 4 CPUs and 4 GB |
 | 9 | The Windows installer did not start: "No bootable option" | The "Press any key to boot from CD" prompt was missed | Restarted and pressed a key in time |
-| 10 | After a restart the agent stays in `pending`: port 1515 on the server is open, 1514 is closed | Open. The service that receives logs did not start. The likely reason is a slow start on a busy disk | In progress: restart `wazuh-manager` and read its log |
+| 10 | After a restart the agent stayed in `pending`: port 1515 on the server was open, 1514 was closed | The service that receives logs did not start. Likely reason: the server booted while the disk was busy with other machines | Restarted the server while the disk was idle, port 1514 opened and the agent connected. Start Wazuh first, the others after it |
 
 ## Lesson
 
