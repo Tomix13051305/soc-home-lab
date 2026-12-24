@@ -11,6 +11,9 @@ What broke while building the lab, why, and what fixed it.
 | 5 | Every SSH login attempt would have been counted twice | The agent read both `journald` and `auth.log` | Kept only `journald` |
 | 6 | A snapshot was taken while Ubuntu was still shutting down | Did not wait for the power-off | Took a new one with the machine off, deleted the bad one |
 | 7 | The first test attack got "Connection refused" | The victim was still booting | Check that the victim is up before attacking |
+| 8 | Kali was very slow | Its disk was on a hard disk together with the other machines, and it had only 2 CPUs and 3 GB | Moved it to the SSD, gave it 4 CPUs and 4 GB |
+| 9 | The Windows installer did not start: "No bootable option" | The "Press any key to boot from CD" prompt was missed | Restarted and pressed a key in time |
+| 10 | After a restart the agent stays in `pending`: port 1515 on the server is open, 1514 is closed | Open. The service that receives logs did not start. The likely reason is a slow start on a busy disk | In progress: restart `wazuh-manager` and read its log |
 
 ## Lesson
 
