@@ -2,7 +2,7 @@
 
 A small home SOC: a Wazuh SIEM watches two virtual machines. I attack them myself in a safe way, look for the traces in the logs and write a short analyst report for each case.
 
-**Status: in progress.** The lab network and the Wazuh server are running, the victim machines are next.
+**Status: in progress.** Wazuh and the Ubuntu victim are set up, Kali is being added, Windows is next.
 
 ## Why
 
@@ -14,8 +14,8 @@ At school I wrote a research paper on password protection and studied dictionary
 |---|---|---|
 | Wazuh 4.14 | SIEM: collects logs, raises alerts | 8 GB |
 | Windows + Sysmon | victim | 4 GB |
-| Ubuntu Server | victim (SSH) | 2 GB |
-| Kali Linux | attacker | to be set |
+| Ubuntu Server | victim (SSH) | 2.5 GB |
+| Kali Linux | attacker | 4 GB |
 
 All machines will share one VirtualBox NAT network, `10.10.10.0/24`.
 
@@ -33,6 +33,9 @@ All machines will share one VirtualBox NAT network, `10.10.10.0/24`.
 
 - [01 - Lab network](setup/01-network.md)
 - [02 - Wazuh server](setup/02-wazuh.md)
+- [03 - Ubuntu victim](setup/03-ubuntu.md)
+- [04 - Kali attacker](setup/04-kali.md)
+- [Error log](setup/errors.md)
 
 ## Safety
 
