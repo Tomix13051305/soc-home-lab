@@ -23,7 +23,7 @@ All machines will share one VirtualBox NAT network, `10.10.10.0/24`.
 
 | # | Attack | MITRE ATT&CK | Status |
 |---|---|---|---|
-| 1 | SSH brute force | T1110.001 | planned |
+| 1 | SSH brute force | T1110.001 | [done](cases/case-01-ssh-bruteforce.md) |
 | 2 | Hidden admin account | T1136.001, T1098 | planned |
 | 3 | Encoded PowerShell | T1059.001 | planned |
 | 4 | Autostart persistence | T1547.001, T1053.005 | planned |
