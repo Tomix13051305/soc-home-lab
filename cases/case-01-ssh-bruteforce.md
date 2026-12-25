@@ -1,6 +1,6 @@
 # Case 01: SSH brute force against ubuntu-01
 
-**Summary:** An attacker ran a dictionary attack over SSH from Kali against `ubuntu-01`, found the password of the account `student` after several failed tries and logged in. Verdict: escalate - the account is compromised.
+**Summary:** An attacker ran a brute-force attack over SSH from Kali against `ubuntu-01`, found the password of the account `student` after several failed tries and logged in. Verdict: escalate - the account is compromised.
 
 **Detection:** Wazuh on `ubuntu-01`.
 - rule 5712 "sshd: brute force trying to get access to the system" (level 10)

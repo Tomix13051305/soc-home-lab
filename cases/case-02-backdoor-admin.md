@@ -9,8 +9,8 @@
 **Attacker actions (run as `student` over SSH from Kali):**
 
 ```bash
-sudo useradd -m -s /bin/bash sysmon-svc
-echo 'sysmon-svc:Backdoor123' | sudo chpasswd
+sudo useradd -m sysmon-svc
+sudo passwd sysmon-svc
 sudo usermod -aG sudo sysmon-svc
 ```
 
