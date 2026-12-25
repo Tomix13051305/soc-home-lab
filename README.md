@@ -45,6 +45,8 @@ Each case follows one routine: run an attack against my own VM, find it in Wazuh
 
 Practice run: [Case 00 - failed logins followed by a success](cases/case-00-warmup.md) (a false positive, to learn how to read an alert).
 
+More attacks planned: [ideas backlog](cases/ideas-backlog.md).
+
 ## What I learned
 
 - Read the raw `full_log`, not just the alert title. The decisive words are `Accepted`/`Failed` and `password`/`publickey`.
