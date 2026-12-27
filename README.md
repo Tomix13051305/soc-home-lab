@@ -2,7 +2,7 @@
 
 A small home SOC. A Wazuh SIEM watches two virtual machines; I attack them myself in a safe, isolated way, find the traces in the logs, and write a short analyst report for each case with a verdict.
 
-**Status:** lab running. 2 of 5 investigations done (plus a practice one). Windows victim and custom rules are next.
+**Status:** lab running on hardware acceleration. 6 of 9 investigations done (plus a practice one). Windows victim and custom detection rules are next.
 
 ## Why
 
@@ -39,9 +39,13 @@ Each case follows one routine: run an attack against my own VM, find it in Wazuh
 |---|---|---|---|---|
 | [01](cases/case-01-ssh-bruteforce.md) | SSH brute force (Hydra) | T1110.001 | yes (rules 5712, 40112) | escalate |
 | [02](cases/case-02-backdoor-admin.md) | Backdoor admin account | T1136.001, T1098 | yes (new user / sudo) | escalate |
-| 03 | Encoded PowerShell | T1059.001 | planned | — |
-| 04 | Autostart persistence | T1547.001, T1053.005 | planned | — |
-| 05 | Security log cleared | T1070.001 | planned | — |
+| [03](cases/case-03-ssh-key-persistence.md) | SSH key persistence | T1098.004 | yes (FIM, rule 550) | escalate |
+| [04](cases/case-04-cron-backdoor.md) | Cron backdoor + C2 callback | T1053.003, T1036 | yes (FIM, rule 554) | escalate |
+| [05](cases/case-05-hidden-root-uid0.md) | Hidden root account (UID 0) | T1136.001, T1078 | yes (rule 5902) | escalate |
+| [06](cases/case-06-ransomware.md) | Ransomware | T1486 | yes (FIM event burst) | escalate |
+| 07 | Encoded PowerShell (Windows) | T1059.001 | planned | — |
+| 08 | Autostart persistence (Windows) | T1547.001, T1053.005 | planned | — |
+| 09 | Security log cleared (Windows) | T1070.001 | planned | — |
 
 Practice run: [Case 00 - failed logins followed by a success](cases/case-00-warmup.md) (a false positive, to learn how to read an alert).
 
